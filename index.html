@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>오스만 제국사 — 12부작</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button id="menu-btn" class="icon-btn" aria-label="목차">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+      <div class="topbar-center">
+        <div class="ep-label" id="ep-label">1편 · 변방의 신인</div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+      <div class="ch-counter" id="ch-counter">1 / 10</div>
+    </header>
+
+    <aside class="drawer" id="drawer" aria-hidden="true">
+      <div class="drawer-header">
+        <h2>오스만 제국사</h2>
+        <p>총 12부작</p>
+        <button id="drawer-close" class="icon-btn" aria-label="닫기">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <nav id="ep-nav" class="ep-nav"></nav>
+    </aside>
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+    <main class="reader">
+      <article class="page" id="page">
+        <div class="page-header">
+          <div class="ep-tag" id="ep-tag">1편 · 변방의 신인</div>
+          <h1 class="ch-title" id="ch-title">몽골이 휩쓸고 간 뒤</h1>
+          <div class="ch-num" id="ch-num">1화</div>
+        </div>
+        <div class="page-body" id="page-body"></div>
+        <div class="page-footer" id="page-footer"></div>
+      </article>
+    </main>
+
+    <nav class="bottombar">
+      <button id="prev-btn" class="nav-btn">
+        <span class="nav-arrow">←</span>
+        <span class="nav-label">이전 화</span>
+      </button>
+      <button id="next-btn" class="nav-btn primary">
+        <span class="nav-label">다음 화</span>
+        <span class="nav-arrow">→</span>
+      </button>
+    </nav>
+
+    <script src="content.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
